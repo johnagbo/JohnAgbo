@@ -1,16 +1,21 @@
-## Hi there 👋
+# John Agama Agbo
 
-<!--
-**johnagbo/JohnAgbo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Teacher | Aspiring AI Researcher | MSc Applicant  
 
-Here are some ideas to get you started:
+## Interests:
+- Artificial Intelligence  
+- Machine Learning  
+- Educational Technology  
+- Data Science  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me:
+I am passionate about using technology to solve real-world problems and improve education through AI and software development.
+
+## Current Goal:
+Preparing for MSc admission in Artificial Intelligence / Computer Science in Europe.
+
+## Skills:
+- Python Programming
+- Basic Machine Learning
+- Web Development (HTML, CSS, JavaScript)
+- Database Management
